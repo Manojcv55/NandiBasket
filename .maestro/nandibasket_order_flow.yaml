@@ -1,0 +1,28 @@
+appId: com.nandibasket.fresh
+---
+- launchApp
+- assertVisible: "NandiBasket • 25 Mins"
+
+- tapOn: "Enter Pincode (e.g. 562101)"
+- inputText: "560001"
+- tapOn: "Check"
+- assertVisible: "Outside Delivery Zone (560001)"
+
+- tapOn: "560001"
+- eraseText
+- inputText: "562101"
+- tapOn: "Check"
+- assertVisible: "Delivering to: Chikkaballapur Town & Nandi Hills, 562101"
+
+- tapOn:
+    id: "plusButton"
+    index: 0
+- tapOn:
+    id: "plusButton"
+    index: 3
+- assertVisible: "2 Items • ₹79"
+
+- tapOn: "Checkout"
+- assertVisible: "Order Confirmed!"
+- tapOn: "Done"
+- assertVisible: "0 Items • ₹0"
