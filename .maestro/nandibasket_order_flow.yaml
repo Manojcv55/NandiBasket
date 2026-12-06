@@ -19,9 +19,11 @@ appId: com.nandibasket.fresh
     timeout: 15000
 - tapOn: "Add Fresh Nandi Tomatoes (1 kg)"
 
-- scrollUntilVisible:
-    element: "Add Nandini Shubham Milk (500 ml)"
+- scroll:
     direction: DOWN
+- extendedWaitUntil:
+    visible: "Add Nandini Shubham Milk (500 ml)"
+    timeout: 10000
 - tapOn: "Add Nandini Shubham Milk (500 ml)"
 
 - assertVisible: "2 Items • ₹79"
