@@ -310,7 +310,7 @@ public class MainActivity extends AppCompatActivity {
 
         int totalItems = 0;
         int itemTotal = 0;
-		List> orderItems = new ArrayList<>();
+		List<Map<String, Object>> orderItems = new ArrayList<>();
         for (Product p : allProducts) {
             if (p.quantity > 0) {
                 totalItems += p.quantity;
