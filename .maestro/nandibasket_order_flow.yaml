@@ -19,8 +19,7 @@ appId: com.nandibasket.fresh
     timeout: 15000
 - tapOn: "Add Fresh Nandi Tomatoes (1 kg)"
 
-- scroll:
-    direction: DOWN
+- scroll: DOWN
 - extendedWaitUntil:
     visible: "Add Nandini Shubham Milk (500 ml)"
     timeout: 10000
