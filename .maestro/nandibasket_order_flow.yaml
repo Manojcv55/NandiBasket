@@ -14,12 +14,16 @@ appId: com.nandibasket.fresh
 - tapOn: "Check"
 - assertVisible: "Delivering to: Chikkaballapur Town & Nandi Hills, 562101"
 
-- tapOn:
-    id: "plusButton"
-    index: 0
-- tapOn:
-    id: "plusButton"
-    index: 3
+- extendedWaitUntil:
+    visible: "Add Fresh Nandi Tomatoes (1 kg)"
+    timeout: 15000
+- tapOn: "Add Fresh Nandi Tomatoes (1 kg)"
+
+- scrollUntilVisible:
+    element: "Add Nandini Shubham Milk (500 ml)"
+    direction: DOWN
+- tapOn: "Add Nandini Shubham Milk (500 ml)"
+
 - assertVisible: "2 Items • ₹79"
 
 - tapOn: "Checkout"
