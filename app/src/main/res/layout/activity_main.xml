@@ -12,14 +12,51 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <TextView
-            android:id="@+id/appTitle"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="NandiBasket • 25 Mins"
-            android:textColor="#FFFFFF"
-            android:textSize="18sp"
-            android:textStyle="bold" />
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/appTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="NandiBasket • 25 Mins"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/adminButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="6dp"
+                android:backgroundTint="#004D40"
+                android:text="Admin"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/myOrdersButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="6dp"
+                android:backgroundTint="#2E7D32"
+                android:text="Orders"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/loginHeaderButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:backgroundTint="#FF6F00"
+                android:text="Login"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+        </LinearLayout>
 
         <TextView
             android:id="@+id/deliveryLocationLabel"
@@ -39,7 +76,7 @@
             <EditText
                 android:id="@+id/pincodeInput"
                 android:layout_width="0dp"
-                android:layout_height="42dp"
+                android:layout_height="40dp"
                 android:layout_weight="1"
                 android:background="#FFFFFF"
                 android:hint="Enter Pincode (e.g. 562101)"
@@ -51,12 +88,23 @@
             <Button
                 android:id="@+id/checkPincodeButton"
                 android:layout_width="wrap_content"
-                android:layout_height="42dp"
+                android:layout_height="40dp"
                 android:layout_marginStart="8dp"
                 android:backgroundTint="#FF6F00"
                 android:text="Check"
                 android:textColor="#FFFFFF" />
         </LinearLayout>
+
+        <EditText
+            android:id="@+id/addressInput"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:hint="House / Street / Landmark in Chikkaballapur"
+            android:inputType="textPostalAddress"
+            android:paddingHorizontal="12dp"
+            android:textSize="13sp" />
 
         <TextView
             android:id="@+id/serviceStatusText"
@@ -65,6 +113,49 @@
             android:layout_marginTop="6dp"
             android:text="Service Active in Chikkaballapur (562101, 562103, 562104)"
             android:textColor="#A5D6A7"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Collapsible Chikkaballapur Dark Store Admin Bar -->
+    <LinearLayout
+        android:id="@+id/adminConsoleBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#E8F5E9"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/manageOrdersAdminButton"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#1B5E20"
+            android:text="Live Orders"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/seedCatalogButton"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FF6F00"
+            android:text="Sync Catalog"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/toggleStockButton"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:backgroundTint="#37474F"
+            android:text="Stock Toggle"
+            android:textColor="#FFFFFF"
             android:textSize="12sp" />
     </LinearLayout>
 
