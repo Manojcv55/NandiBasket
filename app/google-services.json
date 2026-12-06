@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498257877323",
+    "project_id": "nandibasket",
+    "storage_bucket": "nandibasket.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498257877323:android:2eefa31278bb3b5c6730ce",
+        "android_client_info": {
+          "package_name": "com.nandibasket.fresh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBHsYGrAsloeNOcRyWtTPCxmatj-2GvFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
