@@ -90,7 +90,7 @@ jobs:
 
   send-email:
     needs: [build-and-test-android]
-    if: always() && secrets.MAIL_TO != '' && secrets.MAIL_USERNAME != '' && secrets.MAIL_PASSWORD != ''
+    if: always()
     runs-on: ubuntu-latest
 
     steps:
